@@ -1,0 +1,229 @@
+:root {
+  /* === CORES PRINCIPAIS === */
+  --cor-primaria: #254636; /* Verde musgo escuro (títulos principais e botão de ação) */
+  --cor-primaria-hover: #1b3528; /* Verde ainda mais escuro para hover */
+
+  /* === FUNDOS === */
+  --cor-fundo-hero: #edf1e7; /* Off-white / creme bem suave da dobra principal */
+  --cor-fundo-branco: #ffffff; /* Branco puro da seção de serviços */
+  --cor-fundo-badge: #eaece4; /* Cinza esverdeado claro da etiqueta superior e cards */
+
+  /* === TEXTOS E BORDAS === */
+  --cor-texto-principal: #233329; /* Verde escuro quase preto (logo e títulos dos cards) */
+  --cor-texto-suave: #6c7870; /* Cinza esverdeado (subtítulos e descrições) */
+  --cor-borda: #d5dbd6; /* Borda sutil do botão "Fale no WhatsApp" e dos cards */
+  --cor-branco: #ffffff; /* Texto interno do botão principal */
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: inter, sans-serif;
+  background-color: var(--cor-fundo-branco);
+}
+header {
+  nav {
+    background-color: var(--cor-fundo-hero);
+    color: var(--cor-texto-suave);
+  }
+  container-fluid {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+.logo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  a {
+    color: var(--cor-primaria);
+    font-family: inter, sans-serif;
+    font-size: 34px;
+    font-weight: bold;
+  }
+  p {
+    color: var(--cor-texto-suave);
+    font-size: 14px;
+  }
+}
+.navbar-toggler,
+.navbar-toggler:focus,
+.navbar-toggler:active {
+  border: 2px solid var(--cor-primaria) !important;
+  box-shadow: none !important;
+  outline: none !important;
+  background-color: transparent !important;
+}
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23254636' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2.5' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+.nav-link {
+  color: var(--cor-texto-suave);
+}
+.nav-link:hover {
+  color: var(--cor-primaria);
+  font-weight: bold;
+  animation: 0.3s;
+}
+.nav-whatsapp {
+  border: 1px solid var(--cor-primaria);
+  border-radius: 10px;
+  font-weight: semi-bold;
+  color: var(--cor-primaria);
+  margin-right: 10px;
+}
+.nav-whatsapp:hover {
+  background-color: var(--cor-primaria);
+  color: white;
+}
+
+main {
+  .secao1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+    padding: 40px 20px;
+    background-color: var(--cor-fundo-hero);
+
+    .jardinagem-perto {
+      background-color: #8fec9b2f;
+      color: var(--cor-primaria);
+      width: fit-content;
+      font-size: 12px;
+      padding: 6px 12px;
+      border-radius: 5%;
+      margin-top: 10px;
+    }
+  }
+}
+.texto-principal-secao1 {
+  margin-top: 2px;
+  font-size: 56px;
+  font-weight: semi-bold;
+  color: var(--cor-primaria);
+}
+.descricao-jardin {
+  margin-top: 10px;
+  font-size: 17px;
+  color: var(--cor-texto-suave);
+}
+.btn-whatsapp {
+  background-color: var(--cor-primaria);
+  color: white;
+  font-weight: semi-bold;
+  font-size: 20px;
+}
+
+.btn-whatsapp:hover {
+  border: 1px solid var(--cor-primaria);
+  color: var(--cor-primaria);
+  font-weight: semi-bold;
+}
+.texto-baixo-btn {
+  font-size: 12px;
+  color: var(--cor-texto-suave);
+  margin-top: 10px;
+}
+.img-jardim {
+  width: 100%;
+}
+
+.img-jardim img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 16px;
+  object-fit: cover;
+}
+footer {
+  background-color: var(--cor-primaria);
+  color: var(--cor-branco);
+  padding: 40px 20px;
+
+  .logo-footer {
+    h1 {
+      color: var(--cor-braco);
+      font-family: inter, sans-serif;
+      font-size: 34px;
+      font-weight: bold;
+    }
+    p {
+      color: rgba(255, 255, 255, 0.626);
+      font-size: 14px;
+    }
+  }
+
+  .endereco {
+    h3 {
+      font-size: 20px;
+      margin-top: 10px;
+    }
+    p {
+      color: rgba(255, 255, 255, 0.626);
+      font-size: 14px;
+      margin-left: 5px;
+    }
+  }
+
+  .contatos-footer {
+    h3 {
+      font-size: 20px;
+      margin-top: 10px;
+    }
+    .redes-sociais {
+      text-decoration: none;
+      color: rgba(255, 255, 255, 0.626);
+    }
+    .redes-sociais:hover {
+      color: var(--cor-braco);
+    }
+  }
+
+  .direitos-autorais {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    p {
+      color: rgba(255, 255, 255, 0.626);
+      font-size: 10px;
+    }
+  }
+}
+
+@media (min-width: 992px) {
+  header nav {
+    padding: 20px 8%;
+  }
+
+  main .secao1 {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 8%;
+    gap: 60px;
+  }
+
+  .conteudo-principal {
+    flex: 1;
+    max-width: 540px;
+  }
+  .texto-principal-secao1 {
+    font-size: 56px;
+  }
+  .img-jardim {
+    flex: 1;
+    max-width: 650px;
+  }
+
+  footer {
+    padding: 60px 8% 30px;
+  }
+}
