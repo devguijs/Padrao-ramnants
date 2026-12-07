@@ -1,6 +1,5 @@
 <!doctype html>
 <html lang="pt-br">
-<html lang="pt-br">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -15,7 +14,7 @@
     />
     <link rel="stylesheet" href="style.css" />
 
-    <title>Padrão</title>
+    <title>raiz. Jardinagem</title>
   </head>
   <body>
     <header>
@@ -86,10 +85,14 @@
             Mais verde, mais vida para o seu espaço
           </h2>
           <p class="descricao-jardin">
-            cuidamos do seu jardim com atenção aos detalhes, Do primeiro plantio
-            á manutençãode todos os dias.
+            Cuidamos do seu jardim com atenção aos detalhes, do primeiro plantio
+            à manutenção de todos os dias.
           </p>
-          <a href="https://wa.me/5561999999999" class="btn btn-whatsapp">
+          <a
+            href="https://wa.me/5561999999999"
+            class="btn btn-whatsapp"
+            target="_blank"
+          >
             Peça um orçamento ↗
           </a>
           <p class="texto-baixo-btn">
@@ -97,13 +100,15 @@
           </p>
         </div>
         <div class="img-jardim">
-          <img src="assets/Jardim em destaque.png" alt="" />
+          <img
+            src="assets/Jardim em destaque.png"
+            alt="Jardim residencial bem cuidado"
+          />
         </div>
       </section>
-    </main>
 
-     <!-- Section O QUE FAZEMOS (cards) -->
-      <section>
+      <!-- Section O QUE FAZEMOS (cards) -->
+      <section id="servicos" class="secao-servicos">
         <h2 class="titulo1">O QUE FAZEMOS?</h2>
         <h3 class="titulo2">Seu jardim em boas mãos</h3>
         <p class="subtitulo secao">
@@ -114,61 +119,86 @@
           <div class="card">
             <h3>01</h3>
             <h4>Jardins e paisagismo</h4>
-            <p>Planejamos um espaço verde que combina com a sua casa e com o seu jeito de viver.</p>
+            <p>
+              Planejamos um espaço verde que combina com a sua casa e com o seu
+              jeito de viver.
+            </p>
           </div>
           <div class="card">
             <h3>02</h3>
             <h4>Manutenção de jardins</h4>
-            <p>Poda, limpeza e cuidado contínuo para manter seu jardim bonito em todas as estações.</p>
+            <p>
+              Poda, limpeza e cuidado contínuo para manter seu jardim bonito em
+              todas as estações.
+            </p>
           </div>
           <div class="card">
             <h3>03</h3>
             <h4>Plantio e renovação</h4>
-            <p>As plantas certas no lugar certo. Renovamos vasos, canteiros e áreas externas.</p>
+            <p>
+              As plantas certas no lugar certo. Renovamos vasos, canteiros e
+              áreas externas.
+            </p>
           </div>
         </div>
       </section>
 
       <!-- Section QUEM JÁ CONFIA -->
-      <section>
-        <h2>QUEM JÁ CONFIA</h2>
-        <h3>O Carinho de quem a gente Cuida</h3>
+      <section id="depoimentos" class="secao-depoimentos">
+        <h2 class="titulo1">QUEM JÁ CONFIA</h2>
+        <h3 class="titulo2">O carinho de quem a gente cuida</h3>
         <div class="cards2">
           <div class="card">
             <div class="estrelas">
               <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
             </div>
             <blockquote>
-              “Meu quintal ganhou outra vida! A equipe entendeu o que eu queria e cuidou de cada detalhe.”
+              “Meu quintal ganhou outra vida! A equipe entendeu o que eu queria
+              e cuidou de cada detalhe.”
               <p><strong>Mariana S.</strong></p>
-              <p>Paisagismo Residencial</p>
+              <p class="servico-cliente">Paisagismo Residencial</p>
             </blockquote>
           </div>
 
           <div class="card">
             <div class="estrelas">
               <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
             </div>
             <blockquote>
-              “Sempre pontuais e caprichosos. Agora tenho um jardim bonito sem me preocupar com a manutenção.”
+              “Sempre pontuais e caprichosos. Agora tenho um jardim bonito sem
+              me preocupar com a manutenção.”
               <p><strong>Carlos R.</strong></p>
-              <p>Manutenção Mensal</p>
+              <p class="servico-cliente">Manutenção Mensal</p>
             </blockquote>
           </div>
 
           <div class="card">
             <div class="estrelas">
               <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
             </div>
             <blockquote>
-              “Me ajudaram a escolher as plantas e deixaram minha varanda linda. Recomendo de olhos fechados!”
+              “Me ajudaram a escolher as plantas e deixaram minha varanda linda.
+              Recomendo de olhos fechados!”
               <p><strong>Ana P.</strong></p>
-              <p>Plantio e Renovação</p>
+              <p class="servico-cliente">Plantio e Renovação</p>
             </blockquote>
           </div>
         </div>
       </section>
-      
+    </main>
+
     <footer>
       <section class="informacoes-footer">
         <div class="logo-footer">
@@ -188,7 +218,10 @@
               target="_blank"
               >Whatsapp ↗</a
             >
-            <a href="https://instagram.com/instagram" class="redes-sociais"
+            <a
+              href="https://instagram.com/instagram"
+              class="redes-sociais"
+              target="_blank"
               >Instagram ↗</a
             >
           </div>
