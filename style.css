@@ -4,7 +4,7 @@
   --cor-primaria-hover: #1b3528; /* Verde ainda mais escuro para hover */
 
   /* === FUNDOS === */
-  --cor-fundo-hero: #edf1e7; /* Off-white / creme bem suave da dobra principal */
+  --cor-fundo-hero: #edf1e7; /* Off-white / creme suave da dobra principal e depoimentos */
   --cor-fundo-branco: #ffffff; /* Branco puro da seção de serviços */
   --cor-fundo-badge: #eaece4; /* Cinza esverdeado claro da etiqueta superior e cards */
 
@@ -14,6 +14,7 @@
   --cor-borda: #d5dbd6; /* Borda sutil do botão "Fale no WhatsApp" e dos cards */
   --cor-branco: #ffffff; /* Texto interno do botão principal */
 }
+
 * {
   margin: 0;
   padding: 0;
@@ -21,15 +22,19 @@
 }
 
 body {
-  font-family: inter, sans-serif;
+  font-family: "Inter", sans-serif;
+  color: var(--cor-texto-principal);
   background-color: var(--cor-fundo-branco);
+  line-height: 1.5;
 }
+
+/* ================= HEADER / NAVBAR ================= */
 header {
   nav {
     background-color: var(--cor-fundo-hero);
     color: var(--cor-texto-suave);
   }
-  container-fluid {
+  .container-fluid {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -38,20 +43,22 @@ header {
 
 .logo {
   display: flex;
-  justify-content: space-between;
-  align-items: center;
+  align-items: baseline;
+  gap: 6px;
 
   a {
     color: var(--cor-primaria);
-    font-family: inter, sans-serif;
     font-size: 34px;
-    font-weight: bold;
+    font-weight: 700;
+    text-decoration: none;
   }
   p {
     color: var(--cor-texto-suave);
     font-size: 14px;
+    margin: 0;
   }
 }
+
 .navbar-toggler,
 .navbar-toggler:focus,
 .navbar-toggler:active {
@@ -60,29 +67,36 @@ header {
   outline: none !important;
   background-color: transparent !important;
 }
+
 .navbar-toggler-icon {
   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23254636' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2.5' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
 }
+
 .nav-link {
   color: var(--cor-texto-suave);
+  transition: color 0.3s ease;
 }
+
 .nav-link:hover {
   color: var(--cor-primaria);
-  font-weight: bold;
-  animation: 0.3s;
+  font-weight: 600;
 }
+
 .nav-whatsapp {
   border: 1px solid var(--cor-primaria);
   border-radius: 10px;
-  font-weight: semi-bold;
+  font-weight: 600;
   color: var(--cor-primaria);
-  margin-right: 10px;
-}
-.nav-whatsapp:hover {
-  background-color: var(--cor-primaria);
-  color: white;
+  padding: 8px 16px !important;
+  width: fit-content;
 }
 
+.nav-whatsapp:hover {
+  background-color: var(--cor-primaria);
+  color: var(--cor-branco);
+}
+
+/* ================= SEÇÃO 1: HERO ================= */
 main {
   .secao1 {
     display: flex;
@@ -98,40 +112,50 @@ main {
       color: var(--cor-primaria);
       width: fit-content;
       font-size: 12px;
+      font-weight: 600;
       padding: 6px 12px;
-      border-radius: 5%;
+      border-radius: 6px;
       margin-top: 10px;
     }
   }
 }
+
 .texto-principal-secao1 {
-  margin-top: 2px;
-  font-size: 56px;
-  font-weight: semi-bold;
+  margin-top: 8px;
+  font-size: 38px;
+  font-weight: 700;
+  line-height: 1.15;
   color: var(--cor-primaria);
 }
+
 .descricao-jardin {
-  margin-top: 10px;
+  margin-top: 14px;
+  margin-bottom: 24px;
   font-size: 17px;
   color: var(--cor-texto-suave);
 }
+
 .btn-whatsapp {
   background-color: var(--cor-primaria);
-  color: white;
-  font-weight: semi-bold;
-  font-size: 20px;
+  color: var(--cor-branco);
+  font-weight: 600;
+  font-size: 18px;
+  padding: 12px 24px;
+  border-radius: 10px;
 }
 
 .btn-whatsapp:hover {
+  background-color: var(--cor-primaria-hover);
   border: 1px solid var(--cor-primaria);
-  color: var(--cor-primaria);
-  font-weight: semi-bold;
+  color: var(--cor-branco);
 }
+
 .texto-baixo-btn {
   font-size: 12px;
   color: var(--cor-texto-suave);
   margin-top: 10px;
 }
+
 .img-jardim {
   width: 100%;
 }
@@ -143,6 +167,126 @@ main {
   border-radius: 16px;
   object-fit: cover;
 }
+
+/* ================= SEÇÕES DO MEIO (SERVIÇOS & DEPOIMENTOS) ================= */
+.secao-servicos,
+.secao-depoimentos {
+  padding: 64px 20px;
+}
+
+.secao-servicos {
+  background-color: var(--cor-fundo-branco);
+}
+
+.secao-depoimentos {
+  background-color: var(--cor-fundo-hero);
+}
+
+.titulo1 {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--cor-texto-suave);
+  margin-bottom: 8px;
+}
+
+.titulo2 {
+  font-size: clamp(1.8rem, 3.2vw, 2.5rem);
+  font-weight: 700;
+  color: var(--cor-primaria);
+  margin-bottom: 10px;
+}
+
+.secao-servicos .subtitulo {
+  font-size: 1rem;
+  color: var(--cor-texto-suave);
+  margin-bottom: 36px;
+}
+
+.secao-depoimentos .titulo2 {
+  margin-bottom: 36px;
+}
+
+/* Grids Mobile First (1 coluna no celular) */
+.cards1,
+.cards2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.card {
+  border: 1px solid var(--cor-borda);
+  border-radius: 12px;
+  padding: 28px;
+}
+
+/* Cards de Serviços */
+.cards1 .card {
+  background-color: var(--cor-fundo-hero);
+}
+
+.cards1 .card h3 {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--cor-primaria);
+  margin-bottom: 16px;
+}
+
+.cards1 .card h4 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--cor-texto-principal);
+  margin-bottom: 10px;
+}
+
+.cards1 .card p {
+  font-size: 0.95rem;
+  color: var(--cor-texto-suave);
+  margin: 0;
+}
+
+/* Cards de Depoimentos */
+.cards2 .card {
+  background-color: var(--cor-fundo-branco);
+  display: flex;
+  flex-direction: column;
+}
+
+.cards2 .estrelas {
+  display: flex;
+  gap: 4px;
+  color: var(--cor-primaria);
+  font-size: 0.9rem;
+  margin-bottom: 18px;
+}
+
+.cards2 blockquote {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--cor-texto-suave);
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.cards2 blockquote p strong {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--cor-texto-principal);
+  margin-top: 20px;
+}
+
+.cards2 .servico-cliente {
+  font-size: 0.82rem;
+  color: var(--cor-texto-suave);
+  margin-top: 2px;
+  margin-bottom: 0;
+}
+
+/* ================= FOOTER ================= */
 footer {
   background-color: var(--cor-primaria);
   color: var(--cor-branco);
@@ -150,10 +294,9 @@ footer {
 
   .logo-footer {
     h1 {
-      color: var(--cor-braco);
-      font-family: inter, sans-serif;
+      color: var(--cor-branco);
       font-size: 34px;
-      font-weight: bold;
+      font-weight: 700;
     }
     p {
       color: rgba(255, 255, 255, 0.626);
@@ -169,7 +312,6 @@ footer {
     p {
       color: rgba(255, 255, 255, 0.626);
       font-size: 14px;
-      margin-left: 5px;
     }
   }
 
@@ -178,26 +320,32 @@ footer {
       font-size: 20px;
       margin-top: 10px;
     }
+    .meios-ctt {
+      display: flex;
+      gap: 16px;
+    }
     .redes-sociais {
       text-decoration: none;
       color: rgba(255, 255, 255, 0.626);
     }
     .redes-sociais:hover {
-      color: var(--cor-braco);
+      color: var(--cor-branco);
     }
   }
 
   .direitos-autorais {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
+    flex-direction: column;
+    gap: 6px;
     p {
       color: rgba(255, 255, 255, 0.626);
-      font-size: 10px;
+      font-size: 12px;
+      margin: 0;
     }
   }
 }
 
+/* ================= DESKTOP (MIN-WIDTH: 992PX) ================= */
 @media (min-width: 992px) {
   header nav {
     padding: 20px 8%;
@@ -215,193 +363,39 @@ footer {
     flex: 1;
     max-width: 540px;
   }
+
   .texto-principal-secao1 {
     font-size: 56px;
   }
+
   .img-jardim {
     flex: 1;
     max-width: 650px;
   }
 
-  footer {
-    padding: 60px 8% 30px;
+  .secao-servicos,
+  .secao-depoimentos {
+    padding: 80px 8%;
   }
-}
 
-:root{
-    /* === CORES PRINCIPAIS === */
-  --cor-primaria: #254636;        /* Verde musgo escuro (títulos principais e botão de ação) */
-  --cor-primaria-hover: #1B3528;  /* Verde ainda mais escuro para hover */
-
-  /* === FUNDOS === */
-  --cor-fundo-hero: #F7F7F2;      /* Off-white / creme bem suave da dobra principal */
-  --cor-fundo-branco: #FFFFFF;    /* Branco puro da seção de serviços */
-  --cor-fundo-badge: #EAECE4;     /* Cinza esverdeado claro da etiqueta superior e cards */
-
-  /* === TEXTOS E BORDAS === */
-  --cor-texto-principal: #233329; /* Verde escuro quase preto (logo e títulos dos cards) */
-  --cor-texto-suave: #6C7870;     /* Cinza esverdeado (subtítulos e descrições) */
-  --cor-borda: #D5DBD6;           /* Borda sutil do botão "Fale no WhatsApp" e dos cards */
-  --cor-branco: #FFFFFF;          /* Texto interno do botão principal */
-
-}
-
-* {
-  box-sizing: border-box;
-  padding: 0;
-  margin: 0;
-}
-
-body {
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-  color: var(--cor-texto-principal);
-  background-color: var(--cor-fundo-branco);
-  line-height: 1.5;
-}
-
-main > section {
-  padding: 72px 24px;
-}
-
-main > section > * {
-  max-width: 1140px;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-main > section:first-of-type {
-  background-color: var(--cor-fundo-branco);
-}
-
-.titulo1 {
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--cor-primaria);
-  margin-bottom: 10px;
-}
-
-.titulo2 {
-  font-size: clamp(1.8rem, 3.2vw, 2.5rem);
-  font-weight: 700;
-  color: var(--cor-primaria);
-  margin-bottom: 10px;
-}
-
-main > section:first-of-type > p {
-  font-size: 1rem;
-  color: var(--cor-texto-suave);
-  margin-bottom: 36px;
-}
-
-/* SessãoCards1 */
-.cards1 {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
-}
-
-.card {
-  border: 1px solid var(--cor-borda);
-  border-radius: 12px;
-  padding: 28px;
-}
-
-.cards1 .card {
-  background-color: var(--cor-fundo-hero);
-}
-
-.cards1 .card h3 {
-  font-size: 0.875rem;
-  font-weight: 600;
-  color: var(--cor-primaria);
-  margin-bottom: 18px;
-}
-
-.cards1 .card h4 {
-  font-size: 1.2rem;
-  font-weight: 700;
-  color: var(--cor-texto-principal);
-  margin-bottom: 10px;
-}
-
-.cards1 .card p {
-  font-size: 0.95rem;
-  color: var(--cor-texto-suave);
-}
-
-/* Sessão2 */
-main > section:nth-of-type(2) {
-  background-color: var(--cor-fundo-hero);
-}
-
-main > section:nth-of-type(2) > h2 {
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--cor-primaria);
-  margin-bottom: 10px;
-}
-
-main > section:nth-of-type(2) > h3 {
-  font-size: clamp(1.8rem, 3.2vw, 2.5rem);
-  font-weight: 700;
-  color: var(--cor-primaria);
-  margin-bottom: 36px;
-}
-
-/* Sessão2cards */
-.cards2 {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
-}
-
-.cards2 .card {
-  background-color: var(--cor-fundo-branco);
-  display: flex;
-  flex-direction: column;
-}
-
-.cards2 .estrelas {
-  display: flex;
-  gap: 4px;
-  color: var(--cor-primaria);
-  font-size: 0.85rem;
-  margin-bottom: 18px;
-}
-
-.cards2 blockquote {
-  font-size: 0.95rem;
-  color: var(--cor-texto-suave);
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-}
-
-.cards2 blockquote p:first-of-type {
-  margin-bottom: 22px;
-  flex: 1;
-}
-
-.cards2 blockquote p strong {
-  display: block;
-  font-size: 0.9rem;
-  font-weight: 700;
-  color: var(--cor-texto-principal);
-}
-
-.cards2 blockquote p:last-of-type {
-  font-size: 0.82rem;
-  color: var(--cor-texto-suave);
-  margin-top: 2px;
-}
-
-@media (max-width: 900px) {
   .cards1,
   .cards2 {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  footer {
+    padding: 60px 8% 30px;
+
+    .informacoes-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+
+    .direitos-autorais {
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+    }
   }
 }
